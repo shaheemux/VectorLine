@@ -1,0 +1,1 @@
+export const UNITS = { px: { k: 1, t: 'px', name: 'Pixels' }, mm: { k: 96 / 25.4, t: 'mm', name: 'Millimetres' }, cm: { k: 96 / 2.54, t: 'cm', name: 'Centimetres' }, in: { k: 96, t: 'in', name: 'Inches' } };
